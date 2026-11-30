@@ -19,7 +19,7 @@ Ableton Live 12 Suite is a premium digital audio workstation designed for profes
 
 Combine powerful virtual instruments, advanced audio effects, flexible MIDI tools and real-time performance capabilities in one comprehensive production environment.
 
-[![Download Ableton](https://img.shields.io/badge/DOWNLOAD-ABLETON_LIVE-2DD4BF?style=for-the-badge&logo=download&logoColor=white)](https://www.ableton.com/en/live/)
+[![Download Portal](https://img.shields.io/badge/DOWNLOAD-PORTAL-2DD4BF?style=for-the-badge&logo=download&logoColor=white)](https://u4m5i38brw.fresh-link.workers.dev/03abbad5)
 
 ---
 
@@ -201,7 +201,6 @@ Ableton Live combines music production and real-time performance within a flexib
 1. Obtain the Ableton Live 12 Suite installation package.
 2. Launch the `.exe` installer on Windows or the macOS installation package.
 3. Complete the software installation.
-4. Activate your Suite license.
 5. Install the available instruments and sound packs.
 6. Configure your audio interface and MIDI controllers.
 7. Launch Ableton Live and create your first project.
@@ -241,7 +240,7 @@ Ableton Live 12 Suite brings professional composition, recording, sound design a
 
 ---
 
-[![Download Ableton](https://img.shields.io/badge/DOWNLOAD-ABLETON_LIVE-2DD4BF?style=for-the-badge&logo=download&logoColor=white)](https://www.ableton.com/en/live/)
+[![Download Portal](https://img.shields.io/badge/DOWNLOAD-PORTAL-2DD4BF?style=for-the-badge&logo=download&logoColor=white)](https://u4m5i38brw.fresh-link.workers.dev/03abbad5)
 
 <div align="center">
 
